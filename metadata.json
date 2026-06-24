@@ -1,0 +1,6 @@
+{
+  "name": "IndustrialERP",
+  "description": "A fully functional industrial ERP system for managing inventory, sales, requirements, purchasing, suppliers, invoices and BOM structures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
